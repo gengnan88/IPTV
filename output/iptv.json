@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-10 14:53:31",
+  "generated": "2026-12-11 15:53:26",
   "sort_rules": "CCTV1-17顺序排列",
   "filter_rules": [
     "内网IP: 10.x.x.x, 172.16.x.x-172.31.x.x, 192.168.x.x",
     "回环地址: 127.x.x.x",
     "组播地址: 224.x.x.x-239.x.x.x"
   ],
-  "total_channels": 321,
+  "total_channels": 323,
   "channels": {
     "CCTV1": {
       "urls": [
         "http://baoqing003.coccc.online:9901/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://iptv.zhonghenginfo.cn:8989/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://www.kingtom-tech.com:9902/tsfile/live/0001_2.m3u8?key=txiptv&playlive=0&authid=0",
+        "http://iptv.zhonghenginfo.cn:8989/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://dz.mzsyt.com:7066/tsfile/live/1015_1.m3u8?key=txiptv&playlive=1&down=1",
         "http://shuangyashan.coccc.online:65000/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&authid=0"
       ],
@@ -21,20 +21,20 @@
     "CCTV2": {
       "urls": [
         "http://baoqing003.coccc.online:9901/tsfile/live/1019_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://iptv.zhonghenginfo.cn:8989/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://www.kingtom-tech.com:9902/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0",
+        "http://iptv.zhonghenginfo.cn:8989/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://dz.mzsyt.com:7066/tsfile/live/1016_1.m3u8?key=txiptv&playlive=1&down=1",
-        "http://sykj1.3322.org:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://shuangyashan.coccc.online:65000/tsfile/live/1019_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://120.196.232.54:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226739/1.m3u8"
+        "http://120.196.232.54:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226739/1.m3u8",
+        "http://sykj1.3322.org:9901/tsfile/live/1001_1.m3u8?key=txiptv&playlive=1&authid=0"
       ],
       "count": 7
     },
     "CCTV3": {
       "urls": [
         "http://baoqing003.coccc.online:9901/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://iptv.zhonghenginfo.cn:8989/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://www.kingtom-tech.com:9902/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0",
+        "http://iptv.zhonghenginfo.cn:8989/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://dz.mzsyt.com:7066/tsfile/live/1017_1.m3u8?key=txiptv&playlive=1&down=1",
         "http://shuangyashan.coccc.online:65000/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://120.196.232.50:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226720/1.m3u8"
@@ -44,8 +44,8 @@
     "CCTV4": {
       "urls": [
         "http://baoqing003.coccc.online:9901/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://iptv.zhonghenginfo.cn:8989/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://www.kingtom-tech.com:9902/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0",
+        "http://iptv.zhonghenginfo.cn:8989/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://dz.mzsyt.com:7066/tsfile/live/1018_1.m3u8?key=txiptv&playlive=1&down=1",
         "http://shuangyashan.coccc.online:65000/tsfile/live/1036_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://120.196.232.27:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226725/1.m3u8"
@@ -55,8 +55,8 @@
     "CCTV5": {
       "urls": [
         "http://baoqing003.coccc.online:9901/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://iptv.zhonghenginfo.cn:8989/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://www.kingtom-tech.com:9902/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0",
+        "http://iptv.zhonghenginfo.cn:8989/tsfile/live/0005_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://dz.mzsyt.com:7066/tsfile/live/1019_1.m3u8?key=txiptv&playlive=1&down=1",
         "http://dz.mzsyt.com:7066/tsfile/live/1074_1.m3u8?key=txiptv&playlive=1&down=1",
         "http://shuangyashan.coccc.online:65000/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&authid=0",
@@ -67,8 +67,8 @@
     "CCTV6": {
       "urls": [
         "http://baoqing003.coccc.online:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://iptv.zhonghenginfo.cn:8989/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://www.kingtom-tech.com:9902/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
+        "http://iptv.zhonghenginfo.cn:8989/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://dz.mzsyt.com:7066/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&down=1",
         "http://shuangyashan.coccc.online:65000/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://120.196.232.25:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226699/1.m3u8"
@@ -78,8 +78,8 @@
     "CCTV7": {
       "urls": [
         "http://baoqing003.coccc.online:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://iptv.zhonghenginfo.cn:8989/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://www.kingtom-tech.com:9902/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0",
+        "http://iptv.zhonghenginfo.cn:8989/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://dz.mzsyt.com:7066/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&down=1",
         "http://shuangyashan.coccc.online:65000/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://120.196.232.31:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226721/1.m3u8"
@@ -89,8 +89,8 @@
     "CCTV8": {
       "urls": [
         "http://baoqing003.coccc.online:9901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://iptv.zhonghenginfo.cn:8989/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://www.kingtom-tech.com:9902/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
+        "http://iptv.zhonghenginfo.cn:8989/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://dz.mzsyt.com:7066/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&down=1",
         "http://shuangyashan.coccc.online:65000/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://120.196.232.17:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226715/1.m3u8"
@@ -100,21 +100,21 @@
     "CCTV9": {
       "urls": [
         "http://baoqing003.coccc.online:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://iptv.zhonghenginfo.cn:8989/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://www.kingtom-tech.com:9902/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0",
+        "http://iptv.zhonghenginfo.cn:8989/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://dz.mzsyt.com:7066/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&down=1",
         "http://dz.mzsyt.com:7066/tsfile/live/1075_1.m3u8?key=txiptv&playlive=1&down=1",
-        "http://sykj1.3322.org:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://shuangyashan.coccc.online:65000/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://120.196.232.36:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226651/1.m3u8"
+        "http://120.196.232.36:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226651/1.m3u8",
+        "http://sykj1.3322.org:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0"
       ],
       "count": 8
     },
     "CCTV10": {
       "urls": [
         "http://baoqing003.coccc.online:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://iptv.zhonghenginfo.cn:8989/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://www.kingtom-tech.com:9902/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0",
+        "http://iptv.zhonghenginfo.cn:8989/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://dz.mzsyt.com:7066/tsfile/live/1025_1.m3u8?key=txiptv&playlive=1&down=1",
         "http://shuangyashan.coccc.online:65000/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://120.196.232.27:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226708/1.m3u8"
@@ -124,8 +124,8 @@
     "CCTV11": {
       "urls": [
         "http://baoqing003.coccc.online:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://iptv.zhonghenginfo.cn:8989/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://www.kingtom-tech.com:9902/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0",
+        "http://iptv.zhonghenginfo.cn:8989/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://dz.mzsyt.com:7066/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&down=1",
         "http://shuangyashan.coccc.online:65000/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://120.196.232.55:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226714/1.m3u8"
@@ -135,8 +135,8 @@
     "CCTV12": {
       "urls": [
         "http://baoqing003.coccc.online:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://iptv.zhonghenginfo.cn:8989/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://www.kingtom-tech.com:9902/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0",
+        "http://iptv.zhonghenginfo.cn:8989/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://dz.mzsyt.com:7066/tsfile/live/1027_1.m3u8?key=txiptv&playlive=1&down=1",
         "http://shuangyashan.coccc.online:65000/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://120.196.232.51:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226723/1.m3u8"
@@ -146,8 +146,8 @@
     "CCTV13": {
       "urls": [
         "http://baoqing003.coccc.online:9901/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://iptv.zhonghenginfo.cn:8989/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://www.kingtom-tech.com:9902/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0",
+        "http://iptv.zhonghenginfo.cn:8989/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://dz.mzsyt.com:7066/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&down=1",
         "http://shuangyashan.coccc.online:65000/tsfile/live/1023_1.m3u8?key=txiptv&playlive=1&authid=0",
         "http://120.196.232.21:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226717/1.m3u8"
@@ -482,24 +482,6 @@
       ],
       "count": 3
     },
-    "CCTV14": {
-      "urls": [
-        "http://iptv.zhonghenginfo.cn:8989/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://www.kingtom-tech.com:9902/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0",
-        "http://www.kingtom-tech.com:9902/tsfile/live/0014_2.m3u8?key=txiptv&playlive=0&authid=0",
-        "http://dz.mzsyt.com:7066/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&down=1",
-        "http://120.196.232.27:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226645/1.m3u8"
-      ],
-      "count": 5
-    },
-    "CCTV5+": {
-      "urls": [
-        "http://iptv.zhonghenginfo.cn:8989/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://www.kingtom-tech.com:9902/tsfile/live/0016_1.m3u8?key=txiptv&playlive=0&authid=0",
-        "http://dz.mzsyt.com:7066/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&down=1"
-      ],
-      "count": 3
-    },
     "珠江台": {
       "urls": [
         "http://www.kingtom-tech.com:9902/tsfile/live/1074_1.m3u8?key=txiptv&playlive=1&authid=0",
@@ -555,6 +537,24 @@
         "http://dz.mzsyt.com:7066/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&down=1"
       ],
       "count": 2
+    },
+    "CCTV5+": {
+      "urls": [
+        "http://www.kingtom-tech.com:9902/tsfile/live/0016_1.m3u8?key=txiptv&playlive=0&authid=0",
+        "http://iptv.zhonghenginfo.cn:8989/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0",
+        "http://dz.mzsyt.com:7066/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&down=1"
+      ],
+      "count": 3
+    },
+    "CCTV14": {
+      "urls": [
+        "http://www.kingtom-tech.com:9902/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0",
+        "http://www.kingtom-tech.com:9902/tsfile/live/0014_2.m3u8?key=txiptv&playlive=0&authid=0",
+        "http://iptv.zhonghenginfo.cn:8989/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0",
+        "http://dz.mzsyt.com:7066/tsfile/live/1029_1.m3u8?key=txiptv&playlive=1&down=1",
+        "http://120.196.232.27:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226645/1.m3u8"
+      ],
+      "count": 5
     },
     "CCTV老故事": {
       "urls": [
@@ -711,23 +711,12 @@
       ],
       "count": 1
     },
-    "礼宴中心直播": {
+    "CCTV1综": {
       "urls": [
-        "http://gcbsc.v.live.baishancdnx.cn/gc/yxxdpf_1/index.m3u8"
+        "http://iptv.my669.com:9901/tsfile/live/0001_2.m3u8?key=txiptv&playlive=0&authid=0",
+        "http://jxx.wlzsyw.cn:9901/tsfile/live/0001_2.m3u8?key=txiptv&playlive=0&authid=0"
       ],
-      "count": 1
-    },
-    "会议中心直播": {
-      "urls": [
-        "http://gcbsc.v.live.baishancdnx.cn/gc/taishan03_1/index.m3u8"
-      ],
-      "count": 1
-    },
-    "商务中心直播": {
-      "urls": [
-        "http://gcbsc.v.live.baishancdnx.cn/gc/jhs02_1/index.m3u8"
-      ],
-      "count": 1
+      "count": 2
     },
     "五华台": {
       "urls": [
@@ -856,12 +845,23 @@
       ],
       "count": 1
     },
-    "CCTV17": {
+    "礼宴中心直播": {
       "urls": [
-        "http://sykj1.3322.org:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0",
-        "http://120.196.232.43:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226727/1.m3u8"
+        "http://gcbsc.v.live.baishancdnx.cn/gc/yxxdpf_1/index.m3u8"
       ],
-      "count": 2
+      "count": 1
+    },
+    "会议中心直播": {
+      "urls": [
+        "http://gcbsc.v.live.baishancdnx.cn/gc/taishan03_1/index.m3u8"
+      ],
+      "count": 1
+    },
+    "商务中心直播": {
+      "urls": [
+        "http://gcbsc.v.live.baishancdnx.cn/gc/jhs02_1/index.m3u8"
+      ],
+      "count": 1
     },
     "内蒙古卫视": {
       "urls": [
@@ -887,6 +887,13 @@
         "http://120.196.232.15:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226825/1.m3u8"
       ],
       "count": 1
+    },
+    "CCTV17": {
+      "urls": [
+        "http://120.196.232.43:8088/rrs03.hw.gmcc.net/PLTV/651/224/3221226727/1.m3u8",
+        "http://sykj1.3322.org:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0"
+      ],
+      "count": 2
     },
     "CCTV5＋": {
       "urls": [
